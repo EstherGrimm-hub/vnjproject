@@ -1,0 +1,50 @@
+.brand-strip {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.brand-item img {
+  height: 40px;
+  object-fit: contain;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+
+.brand-item img:hover {
+  opacity: 1;
+}
+.quick-cart {
+  position: fixed;
+  top: 0;
+  right: -420px;
+  width: 380px;
+  max-width: 90%;
+  height: 100vh;
+  background: #fff;
+  z-index: 9999;
+  transition: right 0.3s ease;
+  box-shadow: -4px 0 20px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+.quick-cart.active {
+  right: 0;
+}
+.admin-mini-chart{
+height:60px;
+display:flex;
+align-items:flex-end;
+gap:4px;
+margin:10px 0;
+}
+
+.admin-mini-chart span{
+flex:1;
+background:#000;
+border-radius:2px;
+opacity:.8;
+}
